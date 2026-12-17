@@ -2,7 +2,7 @@
 
 Ultimate Livestream Tool for Fart Finding. For Windows 10 and 11 (64-bit).
 
-## [⬇ Download ULTFF](https://github.com/ultff-app/ultff/releases/download/v1.2.0/ULTFF.zip)
+## [⬇ Download ULTFF](https://github.com/ultff-app/ultff/releases/download/v1.3.0/ULTFF.zip)
 
 1. Download the file (about 1.1 GB) and extract the whole folder. Do not open it from inside the zip.
 2. Open **ULTFF.exe**. If Windows says "Windows protected your PC", click **More info** > **Run anyway**.
